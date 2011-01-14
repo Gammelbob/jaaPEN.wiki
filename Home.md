@@ -1,4 +1,4 @@
-###Welcome to the jaaPEN wiki.  
+###Welcome to the jaaPEN wiki  
 Feel free to edit this page.
 
 some output samples:
